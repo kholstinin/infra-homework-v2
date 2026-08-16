@@ -1,5 +1,4 @@
 const yaml = require("yaml");
-const fs = require("node:fs");
 const path = require("node:path")
 
 const { registerHooks } = require('node:module');
