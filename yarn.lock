@@ -2350,6 +2350,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"eslint-visitor-keys@npm:5.0.1":
+  version: 5.0.1
+  resolution: "eslint-visitor-keys@npm:5.0.1"
+  checksum: 10c0/16190bdf2cbae40a1109384c94450c526a79b0b9c3cb21e544256ed85ac48a4b84db66b74a6561d20fe6ab77447f150d711c2ad5ad74df4fcc133736bce99678
+  languageName: node
+  linkType: hard
+
 "eslint-visitor-keys@npm:^3.4.3":
   version: 3.4.3
   resolution: "eslint-visitor-keys@npm:3.4.3"
@@ -4697,6 +4704,8 @@ __metadata:
 "task-2@workspace:tasks/task-2":
   version: 0.0.0-use.local
   resolution: "task-2@workspace:tasks/task-2"
+  dependencies:
+    eslint-visitor-keys: "npm:5.0.1"
   languageName: unknown
   linkType: soft
 

@@ -2,11 +2,15 @@
   "name": "task-2",
   "version": "1.0.0",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "test:yarn": "node test/index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "eslint-visitor-keys": "5.0.1"
+  }
 }
